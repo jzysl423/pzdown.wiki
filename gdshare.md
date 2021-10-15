@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.a9663575NdJ8Jp&id=98b1b942bbfb461b97e9c0f518495a51
+magnet:?xt=urn:btih:761a9bfacc1965b14aaa27009e7fe076b938a5bf
