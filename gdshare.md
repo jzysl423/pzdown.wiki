@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:0dfbcf439d7e5b2424a83a1faf860f886d5d6581
-
-magnet:?xt=urn:btih:978bdacd3adfd23590aa9e17256fbf972e681f2d
+magnet:?xt=urn:btih:525e6546ba09228ee8e9e927315959937e31f469&dn=My.Name.S01.KOREAN.1080p.NF.WEB-DL.x265.10bit.HDR.DDP5.1-AGLET%5Brartv%5D&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13720&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14720
