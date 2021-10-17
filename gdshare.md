@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:5739dda1433885f30229f35c28e4ca945372e0b4
+magnet:?xt=urn:btih:72e5424b042aa9b00fc236514bc4300d743938f7&dn=The.Trip.2021.NORWEGIAN.1080p.NF.WEBRip.DDP5.1.x264-AGLET&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12780&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13750
