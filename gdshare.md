@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:c288207434c1fc37cadf5ac2dfe16c1c259b9129&dn=Slumber.Party.Massacre.2021.1080p.WEBRip.x264-BAE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2930&tr=udp%3A%2F%2F9.rarbg.to%3A2750&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13750&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.760e35756HypXh&id=bb82a543a936458f8c07384a24d9280c
