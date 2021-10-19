@@ -1,1 +1,4 @@
-magnet:?xt=urn:btih:6888d87d56b583273ae3b39d8d9c531e7764bfa4&tr=http://p4p.arenabg.com:1337/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://9.rarbg.com:2810/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://open.stealth.si:80/announce&tr=udp://exodus.desync.com:6969/announce&tr=http://tracker.openbittorrent.com:80/announce&tr=http://openbittorrent.com:80/announce&tr=udp://www.torrent.eu.org:451/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.tiny-vps.com:6969/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://tracker.bitsearch.to:1337/announce&tr=udp://retracker.sevstar.net:2710/announce&tr=udp://retracker.lanta-net.ru:2710/announce&tr=udp://inferno.demonoid.is:3391/announce&tr=udp://fe.dealclub.de:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=udp://bt2.archive.org:6969/announce&tr=udp://bt1.archive.org:6969/announce&tr=http://tracker.bt4g.com:2095/announce
+magnet:?xt=urn:btih:002cce82d763443424e23025a4a3bb60ae711eae
+
+magnet:?xt=urn:btih:45406bde1fda1ca24afed025bb975e9c4c74f953
+
