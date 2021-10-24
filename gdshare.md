@@ -1,1 +1,1 @@
-https://xlxz11.herokuapp.com/files/api/raw/Blood.Sweat.and.Terrors.2018.1080p.WEBRip.x265-RARBG.mp4?k=1635045485688&inline=true
+https://xlxz11.herokuapp.com/files/api/raw/Blood.Sweat.and.Terrors.2018.1080p.WEBRip.x265-RARBG/Blood.Sweat.and.Terrors.2018.1080p.WEBRip.x265-RARBG.mp4?k=1635046345463&inline=true
