@@ -1,1 +1,4 @@
-magnet:?xt=urn:btih:6b1c78e96d6adf0c6369b1c445f9b67624ea0e6b
+magnet:?xt=urn:btih:e4aac7845f804dc504c9ec48255fe89015b50fc2&dn=Nobody.Sleeps.In.The.Woods.Tonight.2.2021.1080p.WEB.h264-RUMOUR&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2840&tr=udp%3A%2F%2F9.rarbg.to%3A2780&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13720&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12740
+
+
+magnet:?xt=urn:btih:5dde37f1c0e3cb9b8d08e5b316b3a4d0fc6ae2b0&dn=Hypnotic.2021.1080p.NF.WEB-DL.DDP5.1.Atmos.x264-EVO[TGx]&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ffasttracker.foreverpirates.co%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.uw0.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2710%2Fannounce
