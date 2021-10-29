@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:640e1f214bc351d0185ce2162d677c3142d2e6b4&dn=Army.of.Thieves.2021.1080p.NF.WEBRip.DDP5.1.Atmos.x264-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2980&tr=udp%3A%2F%2F9.rarbg.to%3A2740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760
+magnet:?xt=urn:btih:a6ad5e1fdcc9170fd6dbcd27cacc87163d8ff09b
