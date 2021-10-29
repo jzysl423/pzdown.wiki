@@ -1,1 +1,4 @@
-magnet:?xt=urn:btih:c33d77137b78aef3d8224232debcbd832280f5ad&dn=Re-Elected.2020.1080p.AMZN.WEBRip.DDP2.0.x264-BATMAN&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2820&tr=udp%3A%2F%2F9.rarbg.to%3A2910&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15730
+magnet:?xt=urn:btih:54c5c140c19306dd652ffab10daa6ba1b27b90e8
+
+magnet:?xt=urn:btih:3c91c9f53be48cbffe417838b936510f7df1f953
+
