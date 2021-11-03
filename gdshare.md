@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:013d3dddebc127aead8a8430da392dd427abf2d4&dn=Nommer.37.2018.720p.BluRay.DTS.x264-ASCE
+magnet:?xt=urn:btih:ceaf2fec37876e4547adb6733c41d4e96384df58&dn=Number.37.2018.WEB.H264-OUTFLATE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2800
