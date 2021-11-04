@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:280aedc1d3c3c3e600fe5fc1b5447c03f4e3d7e6&dn=バンパイアハンターD.Vampire.Hunter.D.Bloodlust.2001.BluRay.1080p.HEVC.10bit.FLAC&DTS.GOA.mkv
+magnet:?xt=urn:btih:2124d4e61f7ed8027838594c6b9cf4bfb861c9d8
