@@ -1,4 +1,1 @@
-magnet:?xt=urn:btih:a07a1dd035ac4b483236c658886688ea6a4ebff8
-
-
-magnet:?xt=urn:btih:4a2fa4c6eb3a6ba3c7b821f6b7ae10108141dec8
+magnet:?xt=urn:btih:86d7679800696c40ccd8d4362aafa20e108315aa&dn=The.Cursed.Deads.Mans.Prey.(2021).1080p.WEB-DL..mkv&tr=http://p4p.arenabg.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://9.rarbg.com:2810/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=http://openbittorrent.com:80/announce&tr=udp://www.torrent.eu.org:451/announce&tr=udp://wassermann.online:6969/announce&tr=udp://vibe.community:6969/announce&tr=udp://udp-tracker.shittyurl.org:6969/announce&tr=udp://tracker1.bt.moack.co.kr:80/announce&tr=udp://tracker0.ufibox.com:6969/announce&tr=udp://tracker.zerobytes.xyz:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.tiny-vps.com:6969/announce&tr=udp://tracker.theoks.net:6969/announce&tr=udp://tracker.ololosh.space:6969/announce&tr=udp://tracker.monitorit4.me:6969/announce&tr=udp://tracker.moeking.me:6969/announce&tr=http://tracker.bt4g.com:2095/announce
