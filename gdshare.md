@@ -1,8 +1,1 @@
-magnet:?xt=urn:btih:f8bb682436d31b18d2265f966a2888ad3111af66
-
-magnet:?xt=urn:btih:1b349efd89b67d3dc6e9769624c475897739a3f3
-
-magnet:?xt=urn:btih:e5ac6f47fb4209ef97e497493a9a0179cda7b6a9
-
-magnet:?xt=urn:btih:1634a85bb345c9f9c28f5aadd0256a2e90410b4b
-
+magnet:?xt=urn:btih:5e720746ff48009c75d431703cbbbf8c64559e73&dn=%2B%2B%2B%20%5BHD%5D%20DASD-937%20THE%E6%99%82%E9%96%93%E5%81%9C%E6%AD%A2%20%E6%86%A7%E3%82%8C%E3%81%AE%E5%A5%B3%E5%AD%90%E3%82%A2%E3%83%8A%E3%81%AB%E6%82%AA%E6%88%AF%E7%97%B4%E2%97%8F%20%E5%8B%83%E8%B5%B7%E3%83%81%E2%97%8B%E3%83%9D%E3%81%93%E3%81%99%E3%82%8A%E4%BB%98%E3%81%91%E3%81%A6%E5%AD%95%E3%81%BE%E3%81%9B%E3%83%8A%E3%83%9E%E5%B0%84%E7%B2%BE%E3%81%97%E3%81%A6%E3%82%84%E3%81%A3%E3%81%9Fww%20%E5%88%9D%E5%B7%9D%E3%81%BF%E3%81%AA%E3%81%BF&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce
