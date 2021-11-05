@@ -1,5 +1,4 @@
-magnet:?xt=urn:btih:5fbd6dd5a14ff9fe8bc6ca00d40ecc74643a8e2e&dn=Apex.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970&tr=udp%3A%2F%2F9.rarbg.to%3A2850&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13720&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760
+magnet:?xt=urn:btih:a07a1dd035ac4b483236c658886688ea6a4ebff8
 
-magnet:?xt=urn:btih:a1eab7f09410c03e102eb9822e0c13321f888452&dn=Pumpkinhead.Ashes.To.Ashes.2006.1080p.AMZN.WEBRip.DDP5.1.x264-squalor&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2930&tr=udp%3A%2F%2F9.rarbg.to%3A2760&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15730&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
 
-magnet:?xt=urn:btih:c672449029fd9fe079780215a90b985e9fa6cdd8&dn=Pumpkinhead.Blood.Feud.2007.1080p.CRKL.WEBRip.AAC2.0.x264-squalor&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2900&tr=udp%3A%2F%2F9.rarbg.to%3A2950&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13730&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710
+magnet:?xt=urn:btih:4a2fa4c6eb3a6ba3c7b821f6b7ae10108141dec8
