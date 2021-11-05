@@ -1,1 +1,5 @@
-https://vod3380.aliyun04.vip.lixian.xunlei.com/download/?fid=NnhznQiX8FWUZ9JzJZerS*R*ErtM0c9wAAAAALtiIQWVe2Z80at5bg4BMNklDVcQ&mid=666&threshold=251&tid=FB0435E27223FFF448702B3D70CE85DA&srcid=0&verno=2&pk=xdrive&e=1636168393&g=BB622105957B667CD1AB796E0E0130D9250D5710&i=3678739D0897F0559467D2732597AB4BE47E12BB&ui=741635481&t=0&hy=1&ms=9366840&th=9366840&pt=0&f=1892667724&vip=SVIP&clientver=7.26.0.7583&spr=vip&fileid=VMni4NetcSXxrLoU6nEBtY8lA1&fext=mp4&userid=741635481&clientid=XoL5lqbDWNW0e7QA&projectid=2rvk4e3gkdnl7u1kl0k&at=955186EC7ECEC2E8FB990E6FE1FB61E6&video
+magnet:?xt=urn:btih:ca0567abba2ebf97137eda64c27afaff994ba3f5
+
+magnet:?xt=urn:btih:e3325847ec53eba4b741599c8ddf30c832464978
+
+magnet:?xt=urn:btih:41cf6e2a8479538bc343d67a60ada909d0a0fb49
