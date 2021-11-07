@@ -1,1 +1,5 @@
-magnet:?xt=urn:btih:52ab6e538861956c2949c9649cdb2a08a04978f7&dn=Dead.and.Beautiful.2021.1080p.WEB.H264-NAISU&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2930&tr=udp%3A%2F%2F9.rarbg.to%3A2820&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14800
+magnet:?xt=urn:btih:ec96b4d5b753f766b82947d4a8cae56662068cf1
+
+magnet:?xt=urn:btih:0fc49a1770f6550428a5626816061339387438cd
+
+magnet:?xt=urn:btih:9a1b53a30a0afe1bad8fb8ed6ecc5cb5c9967e9a
