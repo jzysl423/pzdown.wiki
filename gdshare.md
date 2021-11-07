@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:73237e8588417f5dd53a96f4aecc78118d064604&dn=Night.Angel.1990.1080p.BluRay.x264-GETiT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2980&tr=udp%3A%2F%2F9.rarbg.to%3A2830&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12780&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760
+https://www.btbtt11.com/attach-download-fid-951-aid-5421406.htm
