@@ -1,1 +1,3 @@
-https://www.btbtt11.com/attach-download-fid-951-aid-5421406.htm
+magnet:?xt=urn:btih:a0fce326eb727d7170440548408c238eee3454d0&dn=Caveat.2020.1080p.BluRay.x264.DTS-HD.MA.5.1-MT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15730&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750
+
+magnet:?xt=urn:btih:e6a8c4d8ea1770ed1bed199dce9abefed6977537&dn=Candyman.2021.1080p.BluRay.x264.DTS-HD.MA.7.1-MT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2790&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790
