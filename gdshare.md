@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.52093575TMBMLE&id=7c39f5deaf80455699690125797b5fab
+magnet:?xt=urn:btih:c898ff95089729c719e1bb24b66d3cee8af242c3&dn=Held.2020.1080p.BluRay.x264-UNVEiL&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2930&tr=udp%3A%2F%2F9.rarbg.to%3A2720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13730&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710
