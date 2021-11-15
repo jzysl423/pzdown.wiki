@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:645ca32eb4f514a476ea6b9e1c982e62289471ff&dn=Trick.2019.1080p.BluRay.x264-SPOOKS&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2890&tr=udp%3A%2F%2F9.rarbg.to%3A2800
+https://www.btbtt11.com/attach-download-fid-951-aid-5425494.htm
