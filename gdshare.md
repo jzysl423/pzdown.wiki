@@ -1,5 +1,1 @@
-magnet:?xt=urn:btih:9304da6526ba6dc33c7b8dabc442ede6f0978eab
-
-magnet:?xt=urn:btih:5eb0538c40c620d5748aa08a40a3b1be3d0fc68e
-
-magnet:?xt=urn:btih:0b38f6ecaacd6d1d1d82b1c7005f793f1ee2ed22
+magnet:?xt=urn:btih:372b1bf19af265743c93296c44e22dea912778cf&dn=%2B%2B%2B%20%5BHD%5D%20KTRA-344E%20%E3%81%94%E5%A5%89%E4%BB%95%E3%83%95%E3%82%A1%E3%82%B6%E3%82%B3%E3%83%B3%E5%A8%98%E3%81%AE%E3%83%91%E3%82%A4%E3%83%91%E3%83%B3%E3%83%9E%E2%97%8B%E3%82%B3%E3%81%AB%E4%B8%AD%E5%87%BA%E3%81%97%20%E5%B1%B1%E5%8F%A3%E8%91%89%E7%91%A0&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce
