@@ -1,1 +1,5 @@
-magnet:?xt=urn:btih:fdd788961ea309948e8a5fd3d8d9efc39b7a9c6e&dn=Skinned.Alive.1990.1080p.BluRay.x264.DD5.1-HANDJOB&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2810&tr=udp%3A%2F%2F9.rarbg.to%3A2930&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770
+magnet:?xt=urn:btih:9304da6526ba6dc33c7b8dabc442ede6f0978eab
+
+magnet:?xt=urn:btih:5eb0538c40c620d5748aa08a40a3b1be3d0fc68e
+
+magnet:?xt=urn:btih:0b38f6ecaacd6d1d1d82b1c7005f793f1ee2ed22
