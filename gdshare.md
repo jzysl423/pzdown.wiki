@@ -1,4 +1,1 @@
-magnet:?xt=urn:btih:dfd5b3c6a191e5ea30fc45cd20f5ecafd6d5e0a5
-
-magnet:?xt=urn:btih:5db445b7d35f7f2bb42036a090e9a4b7c97bee58
-
+magnet:?xt=urn:btih:891aed27eab712a9cb20e6f39ac662a39409a432&dn=House.of.The.Witchdoctor.2013.1080p.WEBRip.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2990&tr=udp%3A%2F%2F9.rarbg.to%3A2820&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14740
