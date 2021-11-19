@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:acdb7da058e8e03f94d6a8c95f654afe8c1e7ab3&dn=Hellbound.S01.KOREAN.1080p.NF.WEBRip.DDP5.1.Atmos.x264-AGLET%5Brartv%5D&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2870&tr=udp%3A%2F%2F9.rarbg.to%3A2750&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12770
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.e7f83575ZPBoQC&id=490b58fb995149588dbc9c6e2b1340cb
