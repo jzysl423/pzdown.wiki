@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.e7f83575ZPBoQC&id=490b58fb995149588dbc9c6e2b1340cb
+magnet:?xt=urn:btih:ad7f6a2fd482d5cacbdacd5ed550026a63ee4018&dn=When.A.Stranger.Calls.2006.REPACK.1080p.WEB.h264-RUMOUR&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2980&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12740
