@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:d10cfa03cd19d7ad80426c62a6fa218504c58b44&dn=Antidote.2021.1080p.BluRay.x264-GETiT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2870&tr=udp%3A%2F%2F9.rarbg.to%3A2830&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12770&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14710
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.14bc3575vnYd2i&id=c709cdd705894d6a8cb5290d1de2ef2a
