@@ -1,5 +1,1 @@
-magnet:?xt=urn:btih:a90088416c9678405647c2b9e3a791a3ea85737d&dn=Crush.The.Skull.2015.1080p.WEBRip.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15770&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12720
-
-magnet:?xt=urn:btih:edd13a83371ee9698080e4c1d513d02534b4d92a&dn=Portals.2019.1080p.WEBRip.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2970&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13730&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12780
-
-magnet:?xt=urn:btih:696ba0bd49c12848dbcf72c47a79c4b9eda3866b&dn=A.Serial.Killers.Guide.to.Life.2019.1080p.WEBRip.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2820&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800
+magnet:?xt=urn:btih:99f32263043c3bd83923659331ed9f8d6f57eb1f&dn=Adam.Chaplin.2011.ITALIAN.1080p.BluRay.x264.DD2.0-MaG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2980&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15770
