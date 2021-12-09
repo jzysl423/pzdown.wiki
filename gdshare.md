@@ -1,3 +1,4 @@
-https://vod0050-aliyun18-vip-lixian.mypikpak.com/download/?fid=FdhjevD9hnFV0YG4VFx6BfIduk69IOd2AQAAAG8t7CzfHQwJDSDv*6NtBLj7YgCR&mid=666&threshold=251&tid=ADD08C79D5F45269C0B3BE49EE3965FC&srcid=0&verno=2&pk=xdrive&e=1639056793&g=6F2DEC2CDF1D0C090D20EFFBA36D04B8FB620091&i=15D8637AF0FD867155D181B8545C7A05F21DBA4E&ui=YaYCdGInijwq-HNv&t=0&hy=1&ms=6300000&th=0&pt=1&f=6289825981&fext=mp4&userid=YaYCdGInijwq-HNv&clientid=YNxT9w7GMdWvEOKa&projectid=2wks56c31dc80sxm5p9&vip=PVIP&clientver=&spr=flow&fileid=VMqPEo_UKUpoJZwVambdosCAo1&at=D9245B8014AF0C6CA888099062EF4D42
+magnet:?xt=urn:btih:957c0268965dfcaf31eae52f82a2e2eea4b99302&dn=Death.Valley.2021.1080p.WEB.H264-NAISU&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2910&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14780&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740
+
 
 
