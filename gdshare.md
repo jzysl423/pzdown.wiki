@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:0c051a1993f8723b869d96499fbe99c4ac68b6f2&dn=The.Expanse.S06E01.Strange.Dogs.1080p.AMZN.WEBRip.DDP5.1.x264-NTb%5Brartv%5D&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2800&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13770
+https://www.btbtt11.com/attach-download-fid-951-aid-5439466.htm
