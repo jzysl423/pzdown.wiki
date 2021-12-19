@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:754751898e10d537910e34aa40629a776d27f908&dn=The.Scary.of.Sixty-First.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2980&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710
+magnet:?xt=urn:btih:69a9e91c70a5fca74820a80bb596242ff8cc9823
