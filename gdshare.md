@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:f98d38e0ed5d4a84d0e5450807fd07a8ead7d77d&dn=Raze.2013.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2820&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14750
-
-magnet:?xt=urn:btih:603bb9201d7344876526e55b8c17459e7f525b5f&dn=Evidence.2012.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2750&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12740&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13730
+magnet:?xt=urn:btih:754751898e10d537910e34aa40629a776d27f908&dn=The.Scary.of.Sixty-First.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2980&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710
