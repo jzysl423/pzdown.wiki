@@ -1,1 +1,2 @@
-magnet:?xt=urn:btih:e9bd705bf05ec7279a6a83c640368d770806621a&dn=Hellraiser.3.Hell.On.Earth.1992.UNRATED.1080p.BluRay.x264-WATCHABLE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2910&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.67ab3575BFI0Lx&id=b827da14b22542309405130f675fb8a4
+
