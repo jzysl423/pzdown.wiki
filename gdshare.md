@@ -1,1 +1,4 @@
-https://218.91.170.241/download/?fid=EYvrXt*FzFjNt*h9SuIrNfgiTg6r7cpQAAAAAKFSLFwfK20K5SGzEu6j71i7tCjU&mid=666&threshold=251&tid=9E1C408E5BE965D15B94AAAF0D907344&srcid=0&verno=2&pk=xdrive&e=1640691018&g=A1522C5C1F2B6D0AE521B312EEA3EF58BBB428D4&i=118BEB5EDF85CC58CDB7E87D4AE22B35F8224E0E&ui=741635481&t=0&hy=1&ms=102400&th=1024&pt=1&f=1355476395&vip=SVIP&clientver=7.26.0.7583&spr=flow&fileid=VMrvbCaUAN7rOcJABzYhmi1BA1&fext=mp4&userid=741635481&clientid=XoL5lqbDWNW0e7QA&projectid=2rvk4e3gkdnl7u1kl0k&at=2507B52FDDDBA9C2DF774A858F56EC43
+magnet:?xt=urn:btih:6d07ff03815e8c87413c249ea1d49035ada6bb4a&dn=Jackals.2017.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13790
+
+magnet:?xt=urn:btih:fc48d023514725ff4a3efeb707cbd8f5907bf79c&dn=The.Echo.2008.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2890&tr=udp%3A%2F%2F9.rarbg.to%3A2760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14730
+
