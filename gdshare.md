@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:0ae8ed1c4777349c340175da76442ae193df0de6&dn=Giallo.2009.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2990&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.26803575ktchj8&id=7c7023d7ff5f408d8ce57114eebc0686
