@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:5993c02b4abfda121b7d14c9498548b9ba4b35f4&dn=DeadHead.2011.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14730
-
-magnet:?xt=urn:btih:e40b877704b9851cfff168054715df2688244a20&dn=Late.Phases.2014.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2800&tr=udp%3A%2F%2F9.rarbg.to%3A2730&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750
+magnet:?xt=urn:btih:38384CC3372C799F2E8B3CB8F87A26C2DA280212
