@@ -1,1 +1,2 @@
-magnet:?xt=urn:btih:53c29bb5efc4d13dacd0bff228d26adfe70c945c&dn=Black.Friday.2021.1080p.BluRay.x264-PiGNUS&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2910&tr=udp%3A%2F%2F9.rarbg.to%3A2840&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14800
+magnet:?xt=urn:btih:cce5cafc08649b9e08a18ec298757aa18d998267&dn=Antlers.2021.1080p.BluRay.x264-PiGNUS&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2900&tr=udp%3A%2F%2F9.rarbg.to%3A2850&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790
+
