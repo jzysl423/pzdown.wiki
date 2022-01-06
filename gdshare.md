@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.68533575BpKNQS&id=a04bbf6c55374719a171543e4c161d44
+magnet:?xt=urn:btih:e85d2492c95b0ceb53946e3e36f0b7603037fe49&dn=The.Beast.2021.1080p.WEB.h264-LAMBiC&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2810&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760
