@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:0ba0eb016b2f0879b9b0671bf36e31d6518ccc4e&dn=The.Beast.2021.SPANISH.1080p.NF.WEBRip.DDP5.1.x264-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2940&tr=udp%3A%2F%2F9.rarbg.to%3A2790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13720
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.8eae35756ou3z4&id=f12cd71979364f9aaa11c458b4a342d2
