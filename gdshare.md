@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.8eae3575aquqlY&id=105e1e4b6bbd4d53b33dbcc389adf406
+magnet:?xt=urn:btih:39fa0306148f4b2d9f3175b3bf98da812422295e&dn=Lone.Wolf.2020.1080p.AMZN.WEBRip.DDP2.0.x264-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2940&tr=udp%3A%2F%2F9.rarbg.to%3A2910&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14790
