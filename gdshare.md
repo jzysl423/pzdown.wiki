@@ -1,1 +1,3 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.54f535752OepgB&id=5635f3dfdf664dd28a2d122c1bfed769
+magnet:?xt=urn:btih:be05424417b386b91c382b9d9dca74a576c86cd5&dn=Terrified.2017.1080p.BluRay.x264-PEGASUS&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740
+
+magnet:?xt=urn:btih:076af733b01852c9cf6889b2c69f37796c3407c1&dn=Hotel.Transylvania.4.Transformania.2022.PROPER.1080p.WEB.H264.Atmos-NAISU&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13750
