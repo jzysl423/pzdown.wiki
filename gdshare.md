@@ -1,1 +1,3 @@
-magnet:?xt=urn:btih:a399b1bd88a124f872b822a1b083460cf9436180&dn=The.Expanse.S06.1080p.AMZN.WEBRip.DDP5.1.x264-MZABI%5Brartv%5D&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2740&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15730&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
+magnet:?xt=urn:btih:3F8B74F55F9AA3C33F2BE4C8D29486ECD24BB770
+
+magnet:?xt=urn:btih:A20F59AE53CDBE489619F36B717EF9879913CF88
