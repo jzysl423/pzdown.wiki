@@ -1,7 +1,1 @@
-magnet:?xt=urn:btih:f1e918cd550433bd653854551b6ad04e048f2975&dn=Stoker.Hills.2020.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2910&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14800
-
-magnet:?xt=urn:btih:209beff11e86fe4607dc66f85ec3739dc4364aef&dn=The.Wake.2017.1080p.AMZN.WEBRip.DDP2.0.x264-PTP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2740&tr=udp%3A%2F%2F9.rarbg.to%3A2730&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
-
-magnet:?xt=urn:btih:ebf19afa318e05c25ea92141217e703133c7268d&dn=The.Curse.of.La.Patasola.2022.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730
-
-magnet:?xt=urn:btih:8e29c5fe4f4aca1c83d156d207b4cb3f10a6ea7f&dn=The.Free.Fall.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730&tr=udp%3A%2F%2F9.rarbg.to%3A2860&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770
+magnet:?xt=urn:btih:a399b1bd88a124f872b822a1b083460cf9436180&dn=The.Expanse.S06.1080p.AMZN.WEBRip.DDP5.1.x264-MZABI%5Brartv%5D&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2740&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15730&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
