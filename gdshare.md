@@ -1,2 +1,3 @@
-magnet:?xt=urn:btih:2ddbeb0dfbc39f2fac754d55c495f4c7710e45ff&dn=The.Halfway.House.2004.1080p.BluRay.x264.AAC2.0-PTP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2930&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790
+magnet:?xt=urn:btih:2ff330dc074ad1147566db34f59859b7bd887b92&dn=Creature.1985.DC.1080p.BluRay.x264-WATCHABLE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2800&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750
 
+magnet:?xt=urn:btih:cdf3a138f3d8ce90306202d7f1a44da8d44a6544&dn=Creature.1985.1080p.BluRay.x264-WATCHABLE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2890&tr=udp%3A%2F%2F9.rarbg.to%3A2770&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13750&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760
