@@ -1,1 +1,6 @@
-https://vod0050-aliyun18-vip-lixian.mypikpak.com/download/?fid=s8t6KS-jDmmaHsSeL3rLujnxda19UAFnAAAAAPsAmdCvrSJyhnzlr5GT4mvIcGhy&mid=666&threshold=251&tid=6EF52ED85375CDAA622E02D98CF0A24F&srcid=0&verno=2&pk=xdrive&e=1642395955&g=FB0099D0AFAD2272867CE5AF9193E26BC8706872&i=B3CB7A292FE30E699A1EC49E2F7ACBBA39F175AD&ui=YcMUHGkXgd7V9358&t=0&hy=0&ms=6300000&th=0&pt=1&f=1728139389&clientid=YNxT9w7GMdWvEOKa&projectid=2wks56c31dc80sxm5p9&vip=FREE&clientver=&spr=flow&fileid=VMtWAbSEW6UbeYys6bxR11Hco1&fext=mp4&userid=YcMUHGkXgd7V9358&at=F05BC3BC94AEE3E27DBFC93521FA3875
+magnet:?xt=urn:btih:aefa85f3e120771e365edf572d4724cc47098c1d&dn=Escape.from.Marwin.2018.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2860&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760
+
+magnet:?xt=urn:btih:b1b447a0cebbff48a480040e88be5a39a715429d&dn=Fingers.2019.PROPER.1080p.WEBRip.x264-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2910&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15730
+
+magnet:?xt=urn:btih:34cff093ec60839661d96b80089344f244fcb407&dn=Re-Kill.2015.1080p.AMZN.WEBRip.DD5.1.x264-WELP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2850&tr=udp%3A%2F%2F9.rarbg.to%3A2910&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14740
+
