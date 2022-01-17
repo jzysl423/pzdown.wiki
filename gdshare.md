@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:47A6662C61323110C939B02AE4F972B140DFCFA7
+magnet:?xt=urn:btih:721e25a646580b11321f69337cd73e9efb1a91a9&dn=The.Runner.2022.1080p.AMZN.WEBRip.DDP2.0.x264-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13730
