@@ -1,1 +1,1 @@
-https://www.btbtt11.com/attach-download-fid-951-aid-5460216.htm
+magnet:?xt=urn:btih:b33a0b68a4f345111fdd9887b5639ddbd2cf3913&dn=An.American.Werewolf.In.Paris.1997.REMASTERED.1080p.BluRay.x264-WATCHABLE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2980&tr=udp%3A%2F%2F9.rarbg.to%3A2830&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12800&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15770
