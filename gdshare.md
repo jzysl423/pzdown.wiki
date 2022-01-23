@@ -1,4 +1,3 @@
-magnet:?xt=urn:btih:a52a5d07e9528b650fa21d671b3f28f81c23e987&dn=Mega.Shark.vs.Kolossus.2015.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12740
+magnet:?xt=urn:btih:38a32d48a97637aa4582146cde3c923c89acf2b9&dn=Mega.Shark.vs.Giant.Octopus.2009.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2900&tr=udp%3A%2F%2F9.rarbg.to%3A2940&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14800
 
-magnet:?xt=urn:btih:e428e04b83ba0ac39117b1711070010e23d977e0&dn=Sharktopus.2010.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2730&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730
-
+magnet:?xt=urn:btih:4525608f8ac99b9b2bf94beea795f2254b6ebc4f&dn=The.Carmilla.Movie.2017.1080p.AMZN.WEBRip.DDP2.0.x264-ACK&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2820&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14780&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15770
