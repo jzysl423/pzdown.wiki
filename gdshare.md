@@ -1,5 +1,1 @@
-magnet:?xt=urn:btih:c0ee8917746b2a2579ccbf0141d06373d9b335d1&dn=Rape.Zombie.Lust.of.the.Dead.2.2013.JAPANESE.1080p.BluRay.x265-VXT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2900&tr=udp%3A%2F%2F9.rarbg.to%3A2830&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15800
-
-magnet:?xt=urn:btih:03edc3867e7705f2b0790959623b88b7f4b7279a&dn=Rape.Zombie.Lust.of.the.Dead.2012.JAPANESE.1080p.BluRay.x265-VXT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2840&tr=udp%3A%2F%2F9.rarbg.to%3A2800&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800
-
-magnet:?xt=urn:btih:884bcc9b6f4f5133a7f6314b026dc904d5d0bf39&dn=Sharktopus.Vs.Pteracuda.2014.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2940&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14740
+magnet:?xt=urn:btih:2c90fcfacf41d90f8ffc4d7c691030bb2d635ef3&dn=Children.of.the.Corn.2009.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770&tr=udp%3A%2F%2F9.rarbg.to%3A2760&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790
