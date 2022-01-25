@@ -1,1 +1,7 @@
-https://www.btbtt11.com/attach-download-fid-951-aid-5463821.htm
+magnet:?xt=urn:btih:0867156a3a807b806bf00871a74e51dc65721d1a&dn=The.Huntress.Rune.of.the.Dead.2019.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2850&tr=udp%3A%2F%2F9.rarbg.to%3A2780&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14710&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13740
+
+magnet:?xt=urn:btih:b95b01a6a5f98434d8665e5c84bdf4fa4f6d1e4d&dn=Land.of.Smiles.2016.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15720
+
+magnet:?xt=urn:btih:d8f92b30fc5a264dce2c7372425b577b39321290&dn=Peelers.2016.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2840&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760
+
+magnet:?xt=urn:btih:8fddcd03622f7b689bdc1469cf02809bc552beb1&dn=Found.2012.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2960&tr=udp%3A%2F%2F9.rarbg.to%3A2860&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14720
