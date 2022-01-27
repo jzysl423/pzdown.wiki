@@ -1,1 +1,7 @@
-magnet:?xt=urn:btih:f64c0e79fba595ac6bd010d03f1b833f1317cb4e&dn=Artik.2019.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760
+magnet:?xt=urn:btih:301fba09963894c3c66912f1d229a0febe0e7ed1&dn=Night.Of.Something.Strange.2016.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2870&tr=udp%3A%2F%2F9.rarbg.to%3A2780&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15750&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14710
+
+magnet:?xt=urn:btih:1f4e6d14c94c9404d082df4640e1772173eec4ce&dn=Model.Hunger.2016.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2960&tr=udp%3A%2F%2F9.rarbg.to%3A2950&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15750
+
+magnet:?xt=urn:btih:691d53193773874b2314773f46f280fdbb913c63&dn=Army.of.Frankensteins.2013.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2830&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780
+
+magnet:?xt=urn:btih:be9e9f70204854785a279a20848173f7d2302b32&dn=Bridgend.2015.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2810&tr=udp%3A%2F%2F9.rarbg.to%3A2900&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15800
