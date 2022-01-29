@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:20bb8c0542ce41e3f856158f2ce6ab4b9bab47eb&dn=The.Curse.Of.King.Tuts.Tomb.2006.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730&tr=udp%3A%2F%2F9.rarbg.to%3A2800&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15800&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12770
-
-magnet:?xt=urn:btih:2fb93e4d0eceb333c248c9878e3472297753956e&dn=The.Gauntlet.2013.1080p.BluRay.x264-GUACAMOLE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2750&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12780
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.4fe63575RLv8T8&id=4790691a971744af9b2d86b3d6646cdc
