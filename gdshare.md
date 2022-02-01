@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.3f373575BSJLS7&id=3c85263f948c4acbbf04bf113f718854
+magnet:?xt=urn:btih:039c364cd0ad97a9e538315d9f56e0bb25ac9d63&dn=The.Red.Ghost.2020.1080p.BluRay.x264-JustWatch&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2890&tr=udp%3A%2F%2F9.rarbg.to%3A2730&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13740
