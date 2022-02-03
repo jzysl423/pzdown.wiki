@@ -1,7 +1,1 @@
-magnet:?xt=urn:btih:1f3b340b9912fe4eb9945f592c3149168ec14267&dn=Why.2021.1080p.BluRay.x264.DD5.1-HANDJOB&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15770
-
-magnet:?xt=urn:btih:7f8cde84c9de22757bb29ef5a5a6a4d1841f6620&dn=Hellmouth.2014.1080p.BluRay.x264.DD5.1-HANDJOB&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12780&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13750
-
-magnet:?xt=urn:btih:635f9831c62a5fba52b3695245bc7956fe09095b&dn=Slapface.2021.1080p.AMZN.WEBRip.DDP2.0.x264-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2840&tr=udp%3A%2F%2F9.rarbg.to%3A2720&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13720
-
-magnet:?xt=urn:btih:e69e996dd0de5dcc4095f24cd594ecc6ee4738ef&dn=Ghosts.of.the.Ozarks.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2850&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790
+magnet:?xt=urn:btih:a586acb6dd702e83cc4194511ed18052e881e8f6&dn=The.Brain.1988.1080p.BluRay.x264-FREEMAN&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2850&tr=udp%3A%2F%2F9.rarbg.to%3A2940&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15750&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750
