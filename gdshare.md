@@ -1,1 +1,3 @@
-https://bj29.cn-beijing.data.alicloudccp.com/13wc5xwh%2F16422801%2F61fd20a59ffe747d63254b89a82728cf4bf59f6f%2F61fd20a5884b5cfad5e04bdaa715caf35536fccd?di=bj29&dr=16422801&f=61fd20a59ffe747d63254b89a82728cf4bf59f6f&response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27Hotel.Inferno.2.The.Cathedral.Of.Pain.2017.1080p.BluRay.x264.AAC-%255BYTS.MX%255D.mp4&u=cf084de3cb5049cb9cabae87bf1dd5d1&x-oss-access-key-id=LTAIsE5mAn2F493Q&x-oss-additional-headers=referer&x-oss-expires=1643983726&x-oss-signature=exTkehWy%2BW7pFozdrx5%2FNJcAl9D3pSMNzxJUXKdIRUo%3D&x-oss-signature-version=OSS2
+magnet:?xt=urn:btih:3a33a430a1748dac5d7bb83dacfedd368b3c3b71
+
+magnet:?xt=urn:btih:a4c811f3b27a9b358a4e3d102da13fb2745580cd
