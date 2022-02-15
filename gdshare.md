@@ -1,5 +1,5 @@
-magnet:?xt=urn:btih:845d3b5424b9bae40ef8873666a247e3f6d16be0
+magnet:?xt=urn:btih:fe8e904032dc14168d80afda7bfb60d60362d8d9&dn=Chillerama.2011.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2740&tr=udp%3A%2F%2F9.rarbg.to%3A2860&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14780
 
-magnet:?xt=urn:btih:9ef1c87bc7872a5c7fed57221d8240cea6109d0e
+magnet:?xt=urn:btih:6ea3acfccd883b84c462c83dcd6df356fb62b983&dn=Apparitions.2021.1080p.WEBRip.AAC2.0.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2810&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800
 
-magnet:?xt=urn:btih:6dfc2901012cb39004822e3e6a7fd83a8f09390a
+magnet:?xt=urn:btih:eb9c0a9e4c12d2d4b381bc7c4cc57765b360c4c6&dn=Flee.the.Light.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2970&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12770
