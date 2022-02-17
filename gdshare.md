@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:2a5f955b984b3f771309505aa04b0196dd17ba98&dn=Nightmare.Cinema.2018.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970&tr=udp%3A%2F%2F9.rarbg.to%3A2730&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750
-
-magnet:?xt=urn:btih:21a4ccf2a9838e49876cb62deb06d7f188c0f3f2&dn=Vampire.2011.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2740&tr=udp%3A%2F%2F9.rarbg.to%3A2790&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15720&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
+magnet:?xt=urn:btih:4fa2e9faa53a03126d45f25b83500227b7a28745&dn=Scream.2022.1080p.WEBRip.DD2.0.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2800&tr=udp%3A%2F%2F9.rarbg.to%3A2850&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14730&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760
