@@ -1,2 +1,5 @@
-magnet:?xt=urn:btih:e448d7f8ab21196011aa526b080e87356be440c9&dn=Scream.2022.PROPER.1080p.WEBRip.AAC2.0.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2750&tr=udp%3A%2F%2F9.rarbg.to%3A2800&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13790&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760
+magnet:?xt=urn:btih:7f55ec75af55f6a53ae53d6ac48cd250a63b0c75&dn=Texas.Chainsaw.Massacre.2022.1080p.NF.WEB-DL.x265.10bit.SDR.DDP5.1.Atmos-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2870&tr=udp%3A%2F%2F9.rarbg.to%3A2780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760
 
+magnet:?xt=urn:btih:ca291a3503e960bd80e12bd6fb30b7223d851e61&dn=Pursuit.2022.1080p.AMZN.WEBRip.DDP5.1.x264-CM&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2890&tr=udp%3A%2F%2F9.rarbg.to%3A2830&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710
+
+magnet:?xt=urn:btih:3900cd863dc4e5ce261dfe78ae4abbd0b10a985c&dn=Ted.K.2021.1080p.AMZN.WEBRip.DDP5.1.x264-CM&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2820&tr=udp%3A%2F%2F9.rarbg.to%3A2900&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14710
