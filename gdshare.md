@@ -1,5 +1,1 @@
-magnet:?xt=urn:btih:24e35eef06e281c2d98111eac237196f9a3b777d&dn=Deadsight.2018.1080p.BluRay.x264-UNVEiL&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2990&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15800&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12800
-
-magnet:?xt=urn:btih:39195ec62a8b5ba7d56fefb25820e50976173ac0&dn=A.Banquet.2021.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2950&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14740
-
-magnet:?xt=urn:btih:a3c40b50cf19cf2391ae18ffd3d7ee0196e90f8d&dn=Incarnation.2022.1080p.WEBRip.DD5.1.x264-NOGRP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2860&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760
+magnet:?xt=urn:btih:59ecd014f01282cb6d8280a6c06b148977f7d1a1
