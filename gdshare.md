@@ -1,1 +1,5 @@
-magnet:?xt=urn:btih:a2a01445d87c228592fb5670869c741934e77cce&dn=Do.Not.Reply.2019.1080p.BluRay.x264.DD5.1-PTP&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730&tr=udp%3A%2F%2F9.rarbg.to%3A2890&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15720&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12720
+magnet:?xt=urn:btih:94add045e67b590b0a5d68a18e31507be73a5393&dn=Helldriver.2010.JAPANESE.DC.1080p.BluRay.x265-VXT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2980&tr=udp%3A%2F%2F9.rarbg.to%3A2890&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14780&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15750
+
+magnet:?xt=urn:btih:4201ba476a75292e65436ab7d33a6b61e95d664a&dn=Haze.2005.1080p.BluRay.x264-BiPOLAR&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2770&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710
+
+magnet:?xt=urn:btih:368849bbfdc4121244c0553be2260b81b1fd9a5e&dn=Diggerz.Black.Lung.Rises.2017.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2980&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14740
