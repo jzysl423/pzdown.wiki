@@ -1,1 +1,5 @@
-magnet:?xt=urn:btih:e4ddf534784cef1f89a8154303cfe0da9f8fb345&dn=No.Exit.2022.1080p.WEB.H264-CUPCAKES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2810&tr=udp%3A%2F%2F9.rarbg.to%3A2740&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730
+magnet:?xt=urn:btih:045ffc475140d691c6723070fcce478040b9cdb0
+
+magnet:?xt=urn:btih:88d905ed1bb4d852abb88730b9b04dd7ff57937c
+
+magnet:?xt=urn:btih:165ad11daac61b6e784f02b2ff25675e8ed6d801
