@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.358b3575SzeTJL&id=aecdc56c8b454047a20e9afc4b92a4e2
+magnet:?xt=urn:btih:064a7e9ab2ca2c6eff429b41a123d56f0a09d509&dn=Devils.Triangle.2021.1080p.BluRay.x264-GETiT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2850&tr=udp%3A%2F%2F9.rarbg.to%3A2890&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13780
