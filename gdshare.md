@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.24893575YW75dL&id=c1e8bb3464a84078a7c87b389df956bb
+magnet:?xt=urn:btih:a1d89e4361164dd9733c4902c46e4e9e0ed0dc5a&dn=Closed.for.the.Season.2010.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2850&tr=udp%3A%2F%2F9.rarbg.to%3A2750&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15710&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
