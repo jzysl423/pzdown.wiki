@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:6912b6431166c5672b86840e8b0263ab14cc58a1&dn=Madman.1981.REMASTERED.1080p.BluRay.x264-WATCHABLE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2960&tr=udp%3A%2F%2F9.rarbg.to%3A2730&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12780&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13740
+magnet:?xt=urn:btih:5cd8d3d4d47ab36924ed6a9ea006f5b49f47c840
