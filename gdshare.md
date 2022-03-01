@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.29fa3575inXxqm&id=059f7cabac794ee9827f361c1988350d
+magnet:?xt=urn:btih:7c0e6c0899df28c8bb56e1dfbf623d4b318644f0&dn=Scream.2022.2160p.AMZN.WEB-DL.x265.10bit.HDR10Plus.DDP5.1-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2940&tr=udp%3A%2F%2F9.rarbg.to%3A2750&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800
