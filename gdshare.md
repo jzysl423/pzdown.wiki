@@ -1,2 +1,1 @@
-￼
 magnet:?xt=urn:btih:f0635babf5fb6410784433ebd432820cfd52ed22&dn=Fresh.2022.1080p.WEB.H264-NAISU&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2750&tr=udp%3A%2F%2F9.rarbg.to%3A2840&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13730&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14710
