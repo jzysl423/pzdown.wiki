@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:ac283ad1f7d9791c4a150c578f79a9dc0dd2ed70
-
-magnet:?xt=urn:btih:7bffceabe8716a293a6e0c403f75c387a4f7e598
+magnet:?xt=urn:btih:f72ec716728acb2fbd6d07452443a7f6c608e3c6&dn=CAWD-343%20%E8%B6%85%E7%BB%9D%E6%B7%AB%E6%8A%80%20%E9%A2%9C%E5%80%BC%E7%94%9A%E8%87%B3%E6%AF%94%E5%81%B6%E5%83%8F%E6%9B%B4%E5%8F%AF%E7%88%B1&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce
