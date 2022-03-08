@@ -1,3 +1,1 @@
-
-添加到豆列
-来自：豆瓣电影
+magnet:?xt=urn:btih:e7b08f780321471e825ce640ce920bf6c489da2d&dn=The.Vigil.2019.1080p.BluRay.x264.DD5.1-SPiRiT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2790&tr=udp%3A%2F%2F9.rarbg.to%3A2940&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13790&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12760
