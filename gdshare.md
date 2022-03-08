@@ -1,1 +1,3 @@
-magnet:?xt=urn:btih:4d37eeec0eb667b542e8b5db60dd1afc8130838f&dn=ExitUs.Play.it.Backwards.2015.1080p.BluRay.x264-STRATOS&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2850
+
+添加到豆列
+来自：豆瓣电影
