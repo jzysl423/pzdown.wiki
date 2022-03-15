@@ -1,3 +1,1 @@
-magnet:?xt=urn:btih:4b4b2adc51a3d620ecb82b5b4ebe0584f7374a82
-
-magnet:?xt=urn:btih:ea0a9fb66c94c9ad264566fd3d6d2d8ab5f17855
+magnet:?xt=urn:btih:6b2ad57171026dd25c1d6957d65b9f596de93f21&dn=Deer.Crossing.2012.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2800&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12770&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13710
