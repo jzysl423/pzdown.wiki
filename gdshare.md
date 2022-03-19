@@ -1,1 +1,5 @@
-magnet:?xt=urn:btih:d9bb8cf9b54b1351948d2c9b00a22250a3e0e02d&dn=Dolly.Deadly.2016.1080p.BluRay.x264.DD2.0-FGT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2750&tr=udp%3A%2F%2F9.rarbg.to%3A2770&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12720&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14800
+magnet:?xt=urn:btih:d135b2b713cbab93277860cb7d4d4809ddbda31b
+
+magnet:?xt=urn:btih:2815f4eca4f250e0b434e0fbcf60b26849eff542
+
+magnet:?xt=urn:btih:338f350e10c61d279ecb58364d2d555c7a1b4f7a
