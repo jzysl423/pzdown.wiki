@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:f0496ddb646d29857b70fa682cd9bc979b0c442e
+magnet:?xt=urn:btih:33ff04535b554afa612e1a4c1ba90717911228c0&dn=Black.Crab.2022.SWEDISH.1080p.NF.WEBRip.DDP5.1.Atmos.x264-TEPES&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770&tr=udp%3A%2F%2F9.rarbg.to%3A2810&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14720
