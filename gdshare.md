@@ -1,2 +1,1 @@
-magnet:?xt=urn:btih:2cac273722c40ff7d221745bec2deed6cbe9825a&dn=Scream.2022.1080p.BluRay.x264.DTS-FGT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2720&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15770&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12770
-
+magnet:?xt=urn:btih:04c8ed6238654ac26bf60842c61fd2089a952c6e&dn=The.Bunker.Game.2022.1080p.AMZN.WEBRip.DDP5.1.x264-alfaHD&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2940&tr=udp%3A%2F%2F9.rarbg.to%3A2950&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13770
