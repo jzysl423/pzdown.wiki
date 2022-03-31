@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:579a20cf407d73f850cb25294d807161fd08799c&dn=Rottentail.2018.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2790&tr=udp%3A%2F%2F9.rarbg.to%3A2890&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14790
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.9dcc3575CxMPgr&id=d88d29363a27459a9a15f5d364426a1a
