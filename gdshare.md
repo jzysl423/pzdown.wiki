@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:0445ad613f86b228fa0e4bef5ceff08e1abf98a5&dn=Galaxy.Of.Horrors.2017.1080p.AMZN.WEBRip.DDP5.1.x264-MRCS&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13790
+magnet:?xt=urn:btih:b8a52dd68473c7a1a36cc3f967a23372aa6b4a45
