@@ -1,1 +1,1 @@
-https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.3ba83575Tt8ekQ&id=c1a6de1d299b4a7aa951b44d445c8a83
+magnet:?xt=urn:btih:a6793dc6b9c4a7771aa4d0ff8edab6ddc97e6522&dn=The.Outfit.2022.1080p.AMZN.WEBRip.DDP5.1.x264-CM&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2900&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12710
