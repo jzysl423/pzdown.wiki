@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:3f63afe6e4df3181e3493fd1500be78f8010c3da&dn=From.S01.1080p.AMZN.WEBRip.DDP5.1.x264-TEPES%5Brartv%5D&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2760&tr=udp%3A%2F%2F9.rarbg.to%3A2740&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14710
+https://pdsapi.aliyundrive.com/v2/redirect?spm=aliyundrive.share.0.0.54253575X8RaYU&id=9c12f978e7f041abbc66cbb390262d43
