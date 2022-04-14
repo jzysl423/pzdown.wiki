@@ -1,1 +1,3 @@
-magnet:?xt=urn:btih:4cde50fddf5097c8aef4b7b9473811f2fe582310&dn=Lamb.2021.1080p.BluRay.x264-SCARE&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2720&tr=udp%3A%2F%2F9.rarbg.to%3A2800&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790
+magnet:?xt=urn:btih:6ba32bb27f59e77f787d1019106478581154644a
+
+magnet:?xt=urn:btih:33cf677a62a428dd8aa6ce2b2138a68db6205101
