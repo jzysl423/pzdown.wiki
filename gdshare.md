@@ -1,2 +1,3 @@
-magnet:?xt=urn:btih:19b267dc296f2138b68cefc38ef3b9f022841b70&dn=Motivational.Growth.2013.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13800&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15750
+magnet:?xt=urn:btih:c06469f7d8644aa1b1d67e8e02926f6e78b6be67
 
+magnet:?xt=urn:btih:601f8e5287febbd2dac52d5345535979e7da13a5
