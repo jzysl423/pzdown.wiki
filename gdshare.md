@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:ca629d9cef06342cf9ed3160fa2e7c493fc5ea06&dn=Cursed.2005.UNRATED.1080p.BluRay.x264.DTS-FGT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2720&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13720&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15760
+https://www.btbtt20.com/attach-download-fid-1183-aid-5545913.htm
