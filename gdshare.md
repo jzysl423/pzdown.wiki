@@ -1,5 +1,1 @@
-magnet:?xt=urn:btih:dbd4cd11f4294a2ca66d9bff06cf27683b002243&dn=Zone.Of.The.Dead.2009.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2880&tr=udp%3A%2F%2F9.rarbg.to%3A2870&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12730&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14770
-
-magnet:?xt=urn:btih:d92fd1f983b8fe6a45a22e711b00c014067f4090&dn=Death.Valley.2021.1080p.BluRay.x264.DTS-HD.MA.5.1-MT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2830&tr=udp%3A%2F%2F9.rarbg.to%3A2820&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790&tr=udp%3A%2F%2Ftracker.slowcheetah.org%3A14760
-
-magnet:?xt=urn:btih:2805c7cd0bbc0cf3403b081c5d7b94a144e9e418&dn=The.Beta.Test.2021.1080p.BluRay.x264.DTS-HD.MA.5.1-MT&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2960&tr=udp%3A%2F%2F9.rarbg.to%3A2990&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15720&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12750
+magnet:?xt=urn:btih:2944d1787d3c873b73b5bbf76225852a5193ee55&dn=The.Poltergeist.of.Borley.Forest.2013.1080p.BluRay.x265-RARBG&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780&tr=udp%3A%2F%2F9.rarbg.to%3A2960&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15740&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12740
