@@ -1,3 +1,2 @@
-https://vod0393-aliyun18-vip-lixian.mypikpak.com/download/?fid=Fk*tUvc8JQ4F*YCV5Ryu8-swBcfaWtxsAQAAAN2vwIgXqzyB-m8tKvQRatvMfweL&mid=666&threshold=251&tid=C42947CDD37CE554F4890C6002D7A524&srcid=0&verno=2&pk=1101&e=1652504566&g=DDAFC08817AB3C81FE6F2D2AF4116ADBCC7F078B&i=164FAD52F73C250E05F98095E51CAEF3FB3005C7&ui=YmqlNBZZ7tkskLYM&t=0&hy=1&ms=10400000&th=10400000&pt=0&f=6121347802&alt=0&pks=1101&spr=vip&fileid=VN1sX1NZGpXgIcptqPMXJB9Oo1&fext=mkv&userid=YmqlNBZZ7tkskLYM&clientid=YNxT9w7GMdWvEOKa&projectid=2wks56c31dc80sxm5p9&vip=PVIP&clientver=&at=3D0A46B3B1287B8CD89CF65382FB3518
-
+magnet:?xt=urn:btih:bb3191a178741eaaf3936c83b4f20175cffbc5bd
 
