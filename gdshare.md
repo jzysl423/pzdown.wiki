@@ -1,8 +1,1 @@
-magnet:?xt=urn:btih:f70c80e94fcdd3e587fbc7d3361d822a9cc2fc6b
-
-magnet:?xt=urn:btih:406940ab2dffdc5018d07dc136f2e19b9d5ad95f
-
-magnet:?xt=urn:btih:e9419db3047ee51f8e4b5c9bac11f925b1137428
-
-magnet:?xt=urn:btih:102c152186f751120c473b5e3340530d392a0857
-
+magnet:?xt=urn:btih:220fb4fbbaed0c18d92d672c98aaedca5efa7db4&dn=Innocent.Curse.2017.JAPANESE.1080p.BluRay.x264.DD5.1-HANDJOB&tr=http%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2910&tr=udp%3A%2F%2F9.rarbg.to%3A2880&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15780&tr=udp%3A%2F%2Ftracker.thinelephant.org%3A12790
