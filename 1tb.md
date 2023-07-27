@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:ed1d25c6188d0ee6cd7e9a1d9cc4720b65533290
+magnet:?xt=urn:btih:a75a0d59db3a5b00f389ebd350e526a44e076495&dn=Fear.the.Night.2023.1080p.AMZN.WEB-DL.DDP5.1.H.264-FGRADE%5BTGx%5D
