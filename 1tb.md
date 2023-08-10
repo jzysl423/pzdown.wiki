@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:82625C4EF2058FA92AF0DB25BB696D90A2BEAC69
+magnet:?xt=urn:btih:82625c4ef2058fa92af0db25bb696d90a2beac69&dn=IPZ-025-U
