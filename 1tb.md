@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:A9E8220482C083AC8A02741C5854CFB482545E8A
+magnet:?xt=urn:btih:53277ad72f787c085017b53f28c47ddc4b54b658&dn=%5B%20Torrent911.io%20%5D%20Megalomaniac.2023.FRENCH.1080p.WEB.x264-FW.mkv
