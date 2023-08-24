@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:7be8e814bb9e5ce10e06b5504cc8fe81b130c3ff&dn=Haunting.of.the.Queen.Mary.2023.1080p.WEB.h264-ETHEL%5BTGx%5D&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.opentrackr.org:1337/announce
+magnet:?xt=urn:btih:0443c3e40b30ab21ad96ad7675920bec3897d821&dn=%e9%98%b3%e5%85%89%e7%94%b5%e5%bd%b1dygod.org.%e5%a6%88%e5%a6%88%e5%8f%af%e4%bb%a5%e5%90%97%ef%bc%9f.2023.BD.1080P.%e4%b8%ad%e8%8b%b1%e5%8f%8c%e5%ad%97.mkv&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2fexodus.desync.com%3a6969%2fannounce
