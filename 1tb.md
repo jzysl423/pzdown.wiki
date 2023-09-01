@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:bb4de318ea09860c1ef678e75bebc66c35fb3250&dn=Perpetrator.2023.1080p.WEB-DL.DDP5.1.x264-AOC%5BTGx%5D&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.opentrackr.org:1337/announce
+magnet:?xt=urn:btih:8c7618c921efe09cf3ffe415fd94e7425a0770ab&dn=%e9%98%b3%e5%85%89%e7%94%b5%e5%bd%b1dygod.org.%e7%8c%ae%e7%a5%ad.2023.BD.1080P.%e4%b8%ad%e8%8b%b1%e5%8f%8c%e5%ad%97.mkv&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2fexodus.desync.com%3a6969%2fannounce
