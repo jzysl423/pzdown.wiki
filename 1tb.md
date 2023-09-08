@@ -1,1 +1,1 @@
-https://gd3.jzysl123.workers.dev/api/download/Hanger.2009.1080i.BluRay.Remux.AVC.DTS-HD.MA.5.1-PTP.mkv?expired=1694250054067&id=1sQGLGmeTOWUDn7PlaJeZaGBzig24UP4t&sig=5af040a4dcf6d5c63fae0b0d50e5f443914e49da0f51af1d06d1b4a728e05131
+https://gd3.jzysl123.workers.dev/api/download/Hanger.2009.1080i.BluRay.Remux.AVC.DTS-HD.MA.5.1-PTP.mkv?expired=1694252035119&id=1lxLQhSr-ZGLXuhvbtkgQaWGoV4M5hFdc&sig=7c1d57cc9f8dde062f579b4de4cb65ca90edd6e34a17f8f25042c9fde60471f2
