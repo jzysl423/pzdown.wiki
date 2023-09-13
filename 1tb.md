@@ -1,1 +1,1 @@
-https://archive.org/download/murder-set-pieces-2004/Murder%20Set%20Pieces.mpg
+magnet:?xt=urn:btih:066126bf0d2801fed52567824bd90892a212f215
