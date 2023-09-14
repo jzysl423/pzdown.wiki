@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:58a2320bad50e1f51ccdbad14d2527bb15c436d6&dn=%e9%98%b3%e5%85%89%e7%94%b5%e5%bd%b1dygod.org.%e5%ad%90%e5%bc%b9%e5%b0%b1%e6%98%af%e4%b8%8a%e5%b8%9d.2023.BD.1080P.%e4%b8%ad%e8%8b%b1%e5%8f%8c%e5%ad%97.mkv&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2fexodus.desync.com%3a6969%2fannounce
+https://www.btbtt11.com/attach-download-fid-1183-aid-6118487.htm
