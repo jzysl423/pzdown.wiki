@@ -1,5 +1,3 @@
-magnet:?xt=urn:btih:a13845a4071ae6bf6e1b43ca703650ee69c9e364
+magnet:?xt=urn:btih:ab8371344e8f576bb0c4a58043d5e6b679b21f4b&dn=The.Devil.on.Trial.2023.1080p.WEB.H264-HTFS[TGx]&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.moeking.me%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce
 
-magnet:?xt=urn:btih:1f7f2b6e5128e4356d0c1f92a73efd64a8b53d99
-
-magnet:?xt=urn:btih:bf2d9d7164a426e4fa7976b952b09025440b6547
+magnet:?xt=urn:btih:a1cea48c42b6276b276b5a4df37f5ab7f46efab1&dn=Mia.And.The.Dragon.Princess.2023.1080p.WEB-DL.DDP2.0.H264-AOC[TGx]&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.moeking.me%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce
