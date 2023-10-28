@@ -1,5 +1,1 @@
-magnet:?xt=urn:btih:c6372bc4ec2e6a02182cf70f93c1f6a84431172b
-
-magnet:?xt=urn:btih:d3046d9113b274b7d883335a64b31d54f152e556
-
-magnet:?xt=urn:btih:c078667d420d1e4fddf3837c72e875c6876ce5e8
+https://vod1470-aliyun06-vip-lixian.xunlei.com/download/?fid=dWsbzE5-MX6H9ZHr6p8IK1ztlf7-1Z5aAAAAAHh1JZV7rhvDSUGvZfri6ylhVKcF&mid=666&threshold=251&tid=F7BA8CB920998176B16C71E9616F4770&srcid=0&verno=2&pk=xdrive&e=1698519723&g=787525957BAE1BC34941AF65FAE2EB296154A705&i=756B1BCC4E7F317E87F591EBEA9F082B5CED95FE&ui=1286198&t=0&hy=0&ms=307200&th=307200&pt=1&f=1520358911&alt=0&pks=654&rts=&spr=flow&fext=mp4&cliplugver=&clientver=&projectid=2rvk4e3gkdnl7u1kl0k&vip=FREE&clientid=Xqp0kJBXWhwaTpB6&fileid=VNhqN00h6-WeRTJChq5OWbMwA1&userid=1286198&at=E217F32DF929077F36CFDD3C62104E3A
