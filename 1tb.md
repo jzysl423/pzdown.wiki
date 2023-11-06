@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:71ff1295811bb95eabb5e51669cd618526b2199e&dn=Jawan.Extended.Cut.2023.Hindi.1080p.NF.WEB-DL.DD%2B5.1.H.264-TheBiscuitMan.mkv&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.opentrackr.org:1337/announce
+https://gd3.jzysl123.workers.dev/api/download/10.31.Part.2.2019.1080p.BluRay.AAC.2.0.x264-PTP-audio.m4a?expired=1699339126953&id=1Ol8OAX5wcPZLGlD9-XSZLC7h-X4BqjUb&sig=1d00793a8017f744d67cfd1f034020394f0d527422742e5cc2587ae1f2cc1d12
