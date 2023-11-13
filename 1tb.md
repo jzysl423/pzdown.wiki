@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:133d2d1c950634a8e5728078308c35109b1b0b1b&dn=%5Bjavdb.com%5DIPZZ-113
+https://d.pcs.baidu.com/file/d5126ab88p94c2f8b6c92880870f01df?fid=2587568388-250528-756054291156966&rt=pr&sign=FDtAERK-DCb740ccc5511e5e8fedcff06b081203-NFQdL3D0jVmeqDO8TqecrhgXBJg=&expires=8h&chkbd=0&chkv=0&dp-logid=1584082522779501909&dp-callid=0&dstime=1699877995&r=297546676&vuk=2587568388&origin_appid=15195230&file_type=0
