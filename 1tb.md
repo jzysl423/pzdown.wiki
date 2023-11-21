@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:e3c36be6e749d6646883d574f308f6e03d778dcb&dn=rutor.info_%D0%97%D0%B0%D0%BA%D0%BB%D1%8F%D1%82%D1%8C%D0%B5.+%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F+%D0%B1%D0%B8%D1%82%D0%B2%D0%B0+%2F+La+Exorcista+%282022%29+WEB-DL+1080p+%D0%BE%D1%82+%D1%81%D0%B5%D0%BB%D0%B5%D0%B7%D0%B5%D0%BD%D1%8C+%7C+D&tr=udp://opentor.net:6969&tr=http://retracker.local/announce
+magnet:?xt=urn:btih:b9530377a4b7daf90765064f9c4dc06fd508d4f6
