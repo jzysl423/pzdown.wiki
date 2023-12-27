@@ -1,1 +1,1 @@
-https://mover02.clicknupload.net:8080/d/g25dwll3lryd7tr77ln5z5ajaj47utgicpmuknxzq36fu4djpwsbh5xz5zo4xea5s7rexevs/S.2023.720p.WEB-DL.DDP2.0.H264-JFF.mkv
+magnet:?xt=urn:btih:7a584ee653803e088fd9f081a883aaa30269f50c
