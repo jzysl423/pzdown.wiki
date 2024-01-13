@@ -1,1 +1,1 @@
-https://mover03.clicknupload.net:8080/d/gw5oepdhlryd7tr7f7n4t527liiw3nhtl4aytfx2zse4e2lyszlnzf6w5dnfixfdgqkmdv3o/U.2023.1080p.WEB.H264-JFF.mp4
+http://down100.dailyuploads.net:182/d/ymcomzluoghlriinn5h3ktyecyih44x3q5iiqudqni6p65msmmid3bjv/U.2023.1080p.WEB.H264-JFF.mp4
