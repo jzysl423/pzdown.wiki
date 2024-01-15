@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:F1699034725063EF2E45CDE3D92A81B6CCCE2D72
+magnet:?xt=urn:btih:ec65cc011aaad26ff0a6cbd9704d0758f24a9174&dn=%e9%98%b3%e5%85%89%e7%94%b5%e5%bd%b1dygod.org.%e6%8f%8f%e5%87%86.2023.BD.1080P.%e4%b8%ad%e8%8b%b1%e5%8f%8c%e5%ad%97.mkv&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2fexodus.desync.com%3a6969%2fannounce
