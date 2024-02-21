@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:008a343ddf8cdb586d6849e2887fee30045a4af4&dn=rutor.info_%D0%9A%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%BC+%2F+Ruthless+%282023%29+WEB-DL+1080p+%D0%BE%D1%82+%D1%81%D0%B5%D0%BB%D0%B5%D0%B7%D0%B5%D0%BD%D1%8C+%7C+D&tr=udp://opentor.net:6969&tr=http://retracker.local/announce
+magnet:?xt=urn:btih:7a265bfb24f947128de6fef2537f84e939350b56
