@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:607ead3d3069269cb0f65e654b81e067bfcb7161
+magnet:?xt=urn:btih:f23c843c0476ef56ba33dc29e2d532dd1ed3b580&dn=rutor.info_%D0%A7%D1%83%D0%B6%D0%B0%D0%BA+%2F+Farang+%2F+Mayhem%21+%282023%29+BDRip+1080p+%D0%BE%D1%82+%D1%81%D0%B5%D0%BB%D0%B5%D0%B7%D0%B5%D0%BD%D1%8C+%7C+D&tr=udp://opentor.net:6969&tr=http://retracker.local/announce
