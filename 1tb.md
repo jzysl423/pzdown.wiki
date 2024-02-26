@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:0427dee422a63db9efd5628eda49179a081ebdca&dn=rutor.info_%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%BE%D0%B9+%D1%81%D1%82%D1%80%D0%B0%D1%85+%2F+Cold+Meat+%282023%29+WEB-DL+1080p+%D0%BE%D1%82+ELEKTRI4KA+%7C+D&tr=udp://opentor.net:6969&tr=http://retracker.local/announce
+magnet:?xt=urn:btih:741186e70d91e0cc7831c1ce01c60318ab251819
