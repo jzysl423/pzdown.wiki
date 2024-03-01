@@ -1,1 +1,1 @@
-https://s32sn.urleecher.com/d/g5snvyfsshzhz54np7rqrvj6v2v6r4ufvs63pvqnpv2hkagcdo4evp2qczzqvkwd2csq3xmc/Sspaceman.2024.1080p.NF.WEB-DL.DDP5.1.Atmos.x264-Telly.mkv
+magnet:?xt=urn:btih:df5fd140e79d05e1c78636192261beea17f6cf17
