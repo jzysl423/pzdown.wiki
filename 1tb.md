@@ -1,1 +1,1 @@
-http://dn11.dailyuploads.net:182/d/yicif63qoghlriinfnh2ufq3cw3n2p6b7vwn3nhnar6b26olqbuavoxt/J.M.2024.720p.AMZN.WEB-DL.DDP5.1.H.264-JFF.mkv
+magnet:?xt=urn:btih:cf524e849c55cc0ef2739d9bc2160cfdb92c6195
