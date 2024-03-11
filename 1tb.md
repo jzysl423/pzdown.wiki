@@ -1,1 +1,1 @@
-https://s32sn.urleecher.com/d/g5sbcz5sshzhz54nodrr3r3owkjfr7uat7xirl5oal3fa3orow5342kpmyrepinurknplcqf/Frogman.2023.1080p.WEB-DL.DDP5.1.H.264-FLUX.mkv
+magnet:?xt=urn:btih:9a06b11a97d1bea27df0dba40c263affb95a02ea
