@@ -1,1 +1,1 @@
-https://wu2.freedl.ink/d/hnsc7mftshzhz54nbxrqbr3g6gy5bmzo2x5nt3l2lkjmrac33hqwkvuhtr524qkpab2iqxpt/C.F.S.t.U.2023.1080p.AMZN.WEB-DL.AAC2.0.H.264-HypStu.mkv
+magnet:?xt=urn:btih:be87eb0495db1fb0519d6b4300eab6fec96874ad
