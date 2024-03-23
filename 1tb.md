@@ -1,1 +1,1 @@
-https://s32sn.urleecher.com/d/g5sojentshzhz54nbtruxuby6ohlpwhfqtcsscj5h64pnkbdar5drwlmwlxkh36ypqmkmroy/S.2024.720p.WEB-DL.AAC2.0.H.264-Cy.mkv
+magnet:?xt=urn:btih:62946719c2e1a6aaef40fd5fafb8aa2d6fe58854
