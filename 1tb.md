@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:2b31c63577792bc2d2d9c521f946196fbc37070b
+https://s83ih.urleecher.com/d/hbsoev5tshzhz54nadrrpdbuub3arasrbluosvmukanswfwwmnerjyewrqhhoybnatqcmfar/S.V.2024.1080p.AMZN.WEB-DL.DDP5.1.H.264-BYNDR.mkv
