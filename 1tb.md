@@ -1,1 +1,1 @@
-https://s83ih.urleecher.com/d/hbsnmcntshzhz54na3ruvc3pwilg225ews2xv6nyhavao62cxvngdzqtlsyczzo3g4gcd7ci/24.Hours.With.Gaspar.2024.1080p.NF.WEB-DL.DDP5.1.H.264-NGP.mkv
+magnet:?xt=urn:btih:eda9f5e2f78db7f54ae9c0a0823bb47ac517fa17
