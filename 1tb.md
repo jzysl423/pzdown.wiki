@@ -1,1 +1,1 @@
-magnet:?xt=urn:btih:4ee43bcfed11c6b8a2f5b77c8562ac793908052a
+https://s83ih.urleecher.com/d/hbsgtynqshzhz54natrrjdlaveszhnka3z5ij3lnrc6u2o3fd47xxiafivadv35gq2syjikl/The.Wages.of.Fear.2024.1080p.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.264-FLUX.mkv
