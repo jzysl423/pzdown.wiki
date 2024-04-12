@@ -1,1 +1,1 @@
-https://s83ih.urleecher.com/d/hbsjb45rshzhz54nc3rrjb34uhvfh6cq54zao3adqtnr2up5yeryjvwdwwmncu7bu7m7dhdm/L.2024.720p.WEB-DL.AAC2.0.H.264-Cy.mkv
+magnet:?xt=urn:btih:1DCD32AA345D98C8CFB38D1B047F3B3191C1A743
